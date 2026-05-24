@@ -1,0 +1,14 @@
+../Core/Src/motors.c:10:6:MotorR_Forward	1
+../Core/Src/motors.c:16:6:MotorR_Backward	1
+../Core/Src/motors.c:22:6:MotorR_Stop	1
+../Core/Src/motors.c:28:6:MotorR_Brake	1
+../Core/Src/motors.c:35:6:MotorL_Forward	1
+../Core/Src/motors.c:41:6:MotorL_Backward	1
+../Core/Src/motors.c:47:6:MotorL_Stop	1
+../Core/Src/motors.c:53:6:MotorL_Brake	1
+../Core/Src/motors.c:59:9:Encoder_Right_Read	1
+../Core/Src/motors.c:64:6:Encoder_Right_Reset	1
+../Core/Src/motors.c:69:9:Encoder_Left_Read	1
+../Core/Src/motors.c:74:6:Encoder_Left_Reset	1
+../Core/Src/motors.c:79:6:Turn_Right_90	7
+../Core/Src/motors.c:107:6:Turn_Left_90	7

@@ -1,0 +1,8 @@
+../Core/Src/i2c.c:16:16:I2C2_WaitFlag	24	static
+../Core/Src/i2c.c:28:16:I2C2_GenerateStart	8	static
+../Core/Src/i2c.c:39:16:I2C2_SendAddress	24	static
+../Core/Src/i2c.c:51:16:I2C2_WriteByte	24	static
+../Core/Src/i2c.c:63:16:I2C2_WaitBTF	8	static
+../Core/Src/i2c.c:68:6:I2C2_Init	4	static
+../Core/Src/i2c.c:99:9:I2C2_Mem_Write	32	static
+../Core/Src/i2c.c:148:9:I2C2_Mem_Read	32	static

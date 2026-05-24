@@ -1,0 +1,7 @@
+../Core/Src/velocity.c:22:13:calc_velocity	40	static
+../Core/Src/velocity.c:35:6:Velocity_Init	40	static
+../Core/Src/velocity.c:44:6:Velocity_Update	24	static
+../Core/Src/velocity.c:59:12:Velocity_GetRight	16	static
+../Core/Src/velocity.c:64:12:Velocity_GetLeft	16	static
+../Core/Src/velocity.c:69:7:Velocity_GetAverage_ms	8	static
+../Core/Src/velocity.c:86:10:Velocity_SafeDistance	24	static

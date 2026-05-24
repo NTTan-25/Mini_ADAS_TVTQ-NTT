@@ -1,0 +1,6 @@
+../Core/Src/mpu6050.c:30:16:MPU6050_ReadRawGz	16	static
+../Core/Src/mpu6050.c:37:6:MPU6050_Init	16	static
+../Core/Src/mpu6050.c:70:6:MPU6050_Update	24	static
+../Core/Src/mpu6050.c:87:7:MPU6050_ResetAngle	4	static
+../Core/Src/mpu6050.c:93:7:MPU6050_GetGz	4	static
+../Core/Src/mpu6050.c:98:7:MPU6050_GetAngle	4	static

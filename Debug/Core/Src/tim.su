@@ -1,0 +1,8 @@
+../Core/Src/tim.c:9:13:TIM1_GPIO_Init	4	static
+../Core/Src/tim.c:28:6:TIM1_Init	8	static
+../Core/Src/tim.c:65:13:TIM2_GPIO_Init	4	static
+../Core/Src/tim.c:81:6:TIM2_Init	8	static
+../Core/Src/tim.c:117:14:TIM3_GPIO_Init	4	static
+../Core/Src/tim.c:142:6:TIM3_Init	8	static
+../Core/Src/tim.c:194:13:TIM4_GPIO_Init	4	static
+../Core/Src/tim.c:213:6:TIM4_Init	8	static
