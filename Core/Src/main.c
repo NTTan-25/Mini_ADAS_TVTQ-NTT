@@ -38,7 +38,7 @@ int main(void)
              PID_STRAIGHT_KD,
              PID_STRAIGHT_INT_LIMIT,
              PID_STRAIGHT_OUT_LIMIT);
-//    Velocity_Init();
+    Velocity_Init();
     Init_OK();
 
     MPU6050_ResetAngle();
